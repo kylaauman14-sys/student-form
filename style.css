@@ -1,0 +1,156 @@
+/* ===== Global Styles ===== */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #e8f7e8; /* soft light green */
+    margin: 0;
+    padding: 40px 0;
+}
+
+/* ===== Card Container ===== */
+.card {
+    width: 480px;
+    margin: auto;
+    padding: 25px 30px;
+    background: #ffffff;
+    border-radius: 12px;
+    border: 2px solid #c7e6c7;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== Page Title ===== */
+.title {
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: #2d5e2d;
+    font-weight: bold;
+}
+
+/* ===== Section Title (Personal Information, etc.) ===== */
+.section-title {
+    font-size: 15px;
+    font-weight: bold;
+    color: #2b5c2b;
+    margin-bottom: 8px;
+    border-left: 5px solid #5dac5d;
+    padding-left:8px;
+}
+
+legend {
+    padding: 0 10px;
+    color: #3a7d44;
+    font-weight: bold;
+}
+
+fieldset {
+    border: 2px solid #a6dba0;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    background: #f2fff2;
+}
+
+label {
+    display: block;
+    margin: 0px 0 0px;
+    color: #2e3a2f;
+    font-weight: bold;
+}
+
+/* ===== Form Layout ===== */
+.row {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.field {
+    font-size: 15px;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #2c5a2c;
+}
+
+/* ===== Input & Select Styling ===== */
+input,
+select,
+textarea {
+    padding: 10px;
+    border: 1.7px solid #aacfa8;
+    border-radius: 6px;
+    background: #f7fff7;
+    transition: 0.2s ease;
+    font-size: 14px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #64b464;
+    box-shadow: 0 0 4px rgba(70, 140, 70, 0.4);
+}
+
+/* ===== Radio Buttons ===== */
+.radio-row label {
+    margin-right: 15px;
+    font-size: 14px;
+}
+
+/* ===== File Input ===== */
+input[type="file"] {
+    background: #ffffff;
+    border: 1.7px solid #aacfa8;
+    padding: 8px;
+}
+
+/* ===== Submit Button ===== */
+button {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: #53a653;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+button:hover {
+    background-color: #3f8f3f;
+}
+
+.input-error {
+    border: 2px solid red !important;
+}
+
+.input-success {
+    border: 2px solid green !important;
+}
+
+.error-text {
+    color: red;
+    font-size: 12px;
+    margin-top: 2px;
+}
+
+/* ===== Error Message ===== */
+#errorMsg {
+    margin-top: 10px;
+    color: red;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Success Message */
+.success-message {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 10px;
+    border: 1px solid #c3e6cb;
+    border-radius: 5px;
+    text-align: center;
+    margin-bottom: 15px;
+}

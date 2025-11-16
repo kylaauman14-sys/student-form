@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<form id="studentForm">
+<div class="card" role="region" aria-label="Student Information Form">
+    <h1 class="title">Student Information Form</h1>
+
+    <fieldset>
+        <legend>Personal Information</legend>
+
+        <!-- Last Name -->
+        <div class="row">
+            <label class="field" for="last">Last Name:</label>
+            <input id="last" name="last" type="text" placeholder="Enter your last name">
+            <span class="error-text"></span>
+        </div>
+
+        <!-- First Name -->
+        <div class="row">
+            <label class="field" for="first">First Name:</label>
+            <input id="first" name="first" type="text" placeholder="Enter your first name">
+            <span class="error-text"></span>
+        </div>
+
+        <!-- Middle Name -->
+        <div class="row">
+            <label class="field" for="middle">Middle Name (Optional):</label>
+            <input id="middle" name="middle" type="text" placeholder="Enter your middle name">
+            <span class="error-text"></span>
+        </div>
+
+        <!-- Age -->
+        <div class="row">
+            <label class="field" for="Age">Age:</label>
+            <input id="Age" name="Age" type="text" placeholder="Enter your Age">
+            <span class="error-text"></span>
+        </div>
+    
+        <!-- Gender -->
+        <div class="row">
+            <label class="field" for="Gender">Gender:</label>
+            <select id="Gender" name="Gender">
+                <option value="">Select Gender</option>
+                <option value="BSIT">Male</option>
+                <option value="BSE">Female</option>
+            </select>
+            <span class="error-text"></span>
+        </div>
+
+        <!-- Date of Birth -->
+        <div class="row">
+            <label class="field" for="dob">Date of Birth:</label>
+            <input id="dob" name="dob" type="date">
+            <span class="error-text"></span>
+        </div>
+
+        <!-- Address -->
+        <div class="row">
+            <label class="field" for="address">Complete Address:</label>
+            <input id="address" name="address" type="text" placeholder="Enter your address">
+            <span class="error-text"></span>
+        </div>
+
+        <!-- Email -->
+        <div class="row">
+            <label class="field" for="email">Email Address:</label>
+            <input id="email" name="email" type="email" placeholder="Enter your email">
+            <span class="error-text"></span>
+        </div>
+
+        <!-- Contact -->
+        <div class="row">
+            <label class="field" for="contact">Contact Number:</label>
+            <input id="contact" name="contact" type="tel" placeholder="Enter your contact number">
+            <span class="error-text"></span>
+        </div>
+    </fieldset>
+
+    <fieldset>
+        <legend>Educational Information</legend>
+
+        <!--Student Number-->
+        <div class="row">
+            <label class="field" for="studnum">Student Number:</label>
+            <input id="studnum" name="studnum" type="text" placeholder="Enter your student number">
+            <span class="error-text"></span>
+        </div>
+
+        <!-- Course -->
+        <div class="row">
+            <label class="field" for="course">Program:</label>
+            <select id="course" name="course">
+                <option value="">Select Program</option>
+                <option value="BSBA HRM">BSBA HRM</option>
+                <option value="BSE">BSE</option>
+                <option value="BSIT">BSIT</option>
+                <option value="BSCpE">BSCpE</option>
+                <option value="BSEd-SCI">BSEd-SCI</option>
+                <option value="BEED GEN">BEED GEN</option>
+                <option value="BECEd">BECEd</option>
+            </select>
+            <span class="error-text"></span>
+        </div>
+
+        <!-- Year -->
+        <div class="row">
+            <label class="field" for="year">Year:</label>
+            <select id="year" name="year">
+                <option value="">Select Year</option>
+                <option>1st Year</option>
+                <option>2nd Year</option>
+                <option>3rd Year</option>
+                <option>4th Year</option>
+            </select>
+            <span class="error-text"></span>
+        </div>
+
+        <div class="row">
+            <label class="field" for="section">Section:</label>
+            <select id="section" name="section">
+                <option value="">-- Select Section --</option>
+                <option>A</option>
+                <option>B</option>
+                <option>C</option>
+                <option>E</option>
+            </select>
+            <span class="error-text"></span>
+      </div>
+
+    </fieldset>
+
+    <div class="row submit-row">
+        <button type="submit">Submit</button>
+    </div>
+
+    <div id="successMsg" class="success-message" style="display:none;">Form has been successfully saved ✅</div>
+
+</div>
+</form>
+
+<script src="studentForm.js"></script>
+</body>
+</html>
